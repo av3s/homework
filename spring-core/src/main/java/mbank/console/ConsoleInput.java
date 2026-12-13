@@ -11,7 +11,7 @@ public class ConsoleInput {
 
     public String readString(String prompt) {
         System.out.print(prompt);
-        for (; ; ) {
+        for (;;) {
             if (!scanner.hasNextLine()) {
                 throw new UnexpectedEndOfInputException();
             }
